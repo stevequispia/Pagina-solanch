@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Donde todavía habitan los recuerdos</title>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Cormorant+Garamond:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="cerrado">
+<canvas id="cielo" aria-hidden="true"></canvas>
+<div id="progreso"></div>
+
+<section id="bienvenida">
+  <div class="luna"></div>
+  <h1>Donde todavía habitan los recuerdos</h1>
+  <p>Hay momentos que el tiempo no consigue borrar</p>
+  <button class="boton" id="entrar">Entrar</button>
+</section>
+
+<nav><a href="#recuerdos">Recuerdos</a><a href="#carta">Mi carta</a><a href="#musica">Música</a></nav>
+
+<main>
+<header id="portada">
+  <div class="luna esquina"></div>
+  <img class="flota izq" src="assets/images/recuerdo1.jpg" alt="">
+  <img class="flota der" src="assets/images/recuerdo2.jpg" alt="">
+  <!-- TEXTOS DE PORTADA -->
+  <h2>Donde todavía habitas, aunque ya no estés</h2>
+  <p>Hay recuerdos que siguen viviendo en nosotros</p>
+  <p class="mano">Feliz Navidad. Que esta noche te encuentre con paz.</p>
+  <svg class="ciudad" viewBox="0 0 800 200" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <path fill="#c9b6e4" d="M0 200V120h60V80h50v60h40V60h60v90h50v-40h60v50h160v-60h50V70h60v80h40V90h70v40h60v70z"/>
+    <g fill="#5b3a63"><path d="M0 200v-25q400-45 800 0v25z"/><circle cx="380" cy="112" r="12"/><path d="M362 170q0-50 18-45t22 45z"/><circle cx="412" cy="119" r="11"/><path d="M392 170q5-45 22-40t17 40z"/></g>
+  </svg>
+</header>
+
+<section id="recuerdos"><h2>Recuerdos</h2>
+  <div class="galeria">
+    <figure><img src="assets/images/recuerdo1.jpg" alt="Recuerdo 1"><figcaption>Un recuerdo que siempre guardaré</figcaption></figure>
+    <figure><img src="assets/images/recuerdo2.jpg" alt="Recuerdo 2"><figcaption>Pequeños momentos que significaron mucho</figcaption></figure>
+    <figure><img src="assets/images/recuerdo3.jpg" alt="Recuerdo 3"><figcaption>Ese día quedó guardado en mi memoria</figcaption></figure>
+    <figure><img src="assets/images/recuerdo4.jpg" alt="Recuerdo 4"><figcaption>Sin planearlo, se convirtió en un recuerdo</figcaption></figure>
+    <figure><img src="assets/images/recuerdo5.jpg" alt="Recuerdo 5"><figcaption>Gracias por cada momento</figcaption></figure>
+  </div>
+</section>
+
+<section id="carta"><h2>Las palabras que llevo dentro</h2>
+  <button id="sobre" aria-label="Abrir la carta"><span>♥</span></button>
+  <div id="papel" class="mano" aria-live="polite"></div>
+</section>
+
+<section id="musica"><h2>Música</h2>
+  <div class="cristal">
+    <p>My Love Mine All Mine · Mitski</p>
+    <div class="ondas"><i></i><i></i><i></i><i></i><i></i></div><small id="estado">En pausa</small>
+    <div class="fila"><button id="play" aria-label="Reproducir o pausar">▶</button><input id="barra" type="range" value="0" max="100" aria-label="Progreso"></div>
+    <div class="fila"><small id="tiempo">0:00 / 0:00</small><label>Volumen <input id="vol" type="range" min="0" max="1" step=".05" value=".7"></label></div>
+  </div>
+</section>
+
+<section id="final"><h2>Una última cosa</h2><button class="boton" id="ver">VER RECUERDO ESPECIAL</button></section>
+</main>
+
+<div id="visor" class="capa" hidden><button class="cerrar">✕</button><button id="ant" aria-label="Anterior">‹</button><figure><img alt=""><figcaption class="mano"></figcaption></figure><button id="sig" aria-label="Siguiente">›</button></div>
+<div id="cine" class="capa" hidden><button class="cerrar">✕</button><video src="assets/video/recuerdo-especial.mp4" controls playsinline preload="metadata"></video></div>
+
+<audio id="cancion" src="assets/audio/cancion.mp3" loop preload="auto" autoplay></audio>
+<script src="js/script.js"></script>
+</body>
+</html>
